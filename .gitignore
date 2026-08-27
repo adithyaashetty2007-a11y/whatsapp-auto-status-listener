@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# WhatsApp authentication and session data
+auth_info/
+auth_info_baileys/
+*.session
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded or temporary media
+downloads/
+temp/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
